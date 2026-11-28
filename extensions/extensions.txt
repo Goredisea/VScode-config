@@ -1,0 +1,15 @@
+batisteo.vscode-django@1.19.0
+catppuccin.catppuccin-vsc@3.19.0
+catppuccin.catppuccin-vsc-icons@1.26.0
+esbenp.prettier-vscode@12.4.0
+formulahendry.auto-rename-tag@0.1.10
+ms-ceintl.vscode-language-pack-es@1.131.2026090407
+ms-python.debugpy@2026.6.0
+ms-python.python@2026.10.0
+ms-python.vscode-pylance@2026.4.1
+ms-python.vscode-python-envs@1.44.0
+ms-vscode.live-server@0.4.20
+sirtori.indenticator@0.7.0
+tonybaloney.vscode-pets@1.37.0
+usernamehw.errorlens@3.30.0
+whizkydee.material-palenight-theme@2.0.5

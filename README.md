@@ -7,6 +7,13 @@ Configuración personal de Visual Studio Code.
 - `User/settings.json`
 - `User/keybindings.json`
 - `User/snippets/`
+- `extensions/extensions.txt` (extensiones instaladas)
+
+## Restaurar extensiones
+
+```bash
+while IFS= read -r ext; do [ -n "$ext" ] && code --install-extension "$ext"; done < extensions/extensions.txt
+```
 
 ## Nota
 
