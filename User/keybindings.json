@@ -1,0 +1,6 @@
+[
+    {
+        "key": "ctrl+alt+shift+p",
+        "command": "vscode-pets.start"
+    }
+]

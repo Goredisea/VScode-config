@@ -1,0 +1,18 @@
+# Sensitive/volatile VS Code data - do not commit
+globalStorage/
+workspaceStorage/
+History/
+*.log
+*.db
+*.vscdb
+*.vscdb-journal
+state.vscdb*
+Cookies*
+Network Persistent State
+Trust Tokens*
+TransportSecurity
+# Common secret patterns
+*.pem
+*.key
+.env
+.env.*
